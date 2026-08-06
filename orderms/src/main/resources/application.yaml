@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: orderms
+  mongodb:
+    authentication-database: admin
+    host: localhost
+    port: 27017
+    database: btgpactualdb
+    username: admin
+    password: "123"
+  data:
+    mongodb:
+      auto-index-creation: true
